@@ -1,0 +1,1 @@
+web: gunicorn backend.server:app -k uvicorn.workers.UvicornWorker
